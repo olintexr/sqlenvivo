@@ -20,6 +20,9 @@
    of data in real systems. The author assumes no responsibility for misuse of this content.
    ===================================================================================================== */
    
+-- [EN] Runs in SQL Server
+-- [ES] Funciona en SQL Server
+
 /* ============================================================
    ES: 1. LIMPIEZA (solo para pruebas)
    EN: 1. CLEANUP (for testing purposes)
@@ -46,8 +49,8 @@ CREATE TABLE Cliente (
 */
 
 /* ============================================================
-   CASO 1: RESTRICT (por defecto)
-   CASE 1: RESTRICT (default behavior)
+   CASO 1: NO ACTION (por defecto)
+   CASE 1: NO ACTION (default behavior)
    ------------------------------------------------------------
    ES: - No permite borrar un Cliente si tiene Pedidos.
    EN: - Does not allow deleting a Cliente if it has Pedidos.
@@ -64,8 +67,12 @@ CREATE TABLE Pedido (
     Cedula INT NOT NULL,
     Fecha DATE NOT NULL,
     FOREIGN KEY (Cedula) REFERENCES Cliente(Cedula)
-    -- ES: RESTRICT es el comportamiento por defecto
-    -- EN: RESTRICT is the default behavior
+    -- ES: NO ACTION es el comportamiento por defecto en SQL Server.
+    --     SQL Server no acepta la palabra RESTRICT; PostgreSQL y MySQL sí,
+    --     con un efecto equivalente en este ejemplo.
+    -- EN: NO ACTION is the default behavior in SQL Server.
+    --     SQL Server does not accept the RESTRICT keyword; PostgreSQL and MySQL do,
+    --     with an equivalent effect in this example.
 );
 
 -- ES: FIN DEL CASO 1
@@ -155,7 +162,7 @@ VALUES
 
 -- ES: Borrar un cliente con pedidos asociados
 -- EN: Delete a cliente with associated pedidos
--- RESTRICT → ERROR
+-- NO ACTION → ERROR
 -- CASCADE → borra también los pedidos / deletes pedidos too
 -- SET NULL → pedidos quedan con Cedula = NULL / pedidos get Cedula = NULL
 -- DELETE FROM Cliente WHERE Cedula = 1;
@@ -168,9 +175,9 @@ VALUES
 -- ES: Actualizar la PK del cliente
 -- EN: Update the client's PK
 
--- ES: RESTRICT → ERROR si existen pedidos que referencian esa Cedula;
+-- ES: NO ACTION → ERROR si existen pedidos que referencian esa Cedula;
 --     permitido si NO hay filas dependientes.
--- EN: RESTRICT → ERROR if there are pedidos referencing that Cedula;
+-- EN: NO ACTION → ERROR if there are pedidos referencing that Cedula;
 --     allowed if there are NO dependent rows.
 
 -- ES: CASCADE → actualiza automáticamente la Cedula en Pedido.

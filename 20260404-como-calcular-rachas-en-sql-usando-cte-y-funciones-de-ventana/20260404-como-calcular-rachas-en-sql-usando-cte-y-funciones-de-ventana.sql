@@ -114,7 +114,7 @@ cte_descarte AS (
 SELECT
     f.fecha,
     COALESCE(COUNT(d.comensal), 0) AS comensales_en_todos_los_dias,
-    COALESCE(STRING_AGG(d.comensal, ', '), '') AS lista_comensales
+    COALESCE(STRING_AGG(d.comensal, ', ') WITHIN GROUP (ORDER BY d.comensal), '') AS lista_comensales
 FROM cte_fechas f
 LEFT JOIN cte_descarte d ON d.fecha = f.fecha
 GROUP BY f.fecha

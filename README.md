@@ -29,6 +29,28 @@ All content is intended solely for **learning**, **experimentation**, and **tech
 
 ---
 
+# 📚 **Scripts y artículos / Scripts and articles**
+
+**[ES]** Los scripts están escritos para **Microsoft SQL Server (T-SQL)**. Otros motores pueden requerir ajustes de sintaxis.  
+**[EN]** The scripts are written for **Microsoft SQL Server (T-SQL)**. Other engines may require syntax adjustments.
+
+| Fecha / Date | Tema / Topic | Script | Artículo / Article |
+|---|---|---|---|
+| 2026-03-28 | Instructores con más presencia en el Top 5 | [SQL](20260328-respuesta-instructores-con-mayor-presencia-en-el-top-5/respuesta-answer.sql) | [Leer / Read](https://sqlenvivo.com/respuesta-instructores-con-mayor-presencia-en-el-top-5/) |
+| 2026-03-30 | Claves e integridad: fundamentos | [SQL](20260330-claves-e-integridad-fundamentos-del-modelo-relacional/20260330-claves-e-integridad-fundamentos-del-modelo-relacional.sql) | [Leer / Read](https://sqlenvivo.com/claves-e-integridad-fundamentos/) |
+| 2026-03-31 | El error oculto de NOT IN con NULL | [SQL](20260331-el-error-oculto-de-not-in-con-null-en-sql/20260331-el-error-oculto-de-not-in-con-null-en-sql.sql) | [Leer / Read](https://sqlenvivo.com/el-error-oculto-de-not-in-con-null-en-sql-explicacion-completa/) |
+| 2026-04-02 | Detectar días consecutivos | [SQL](20260402-dias-consecutivos/20260402-dias-consecutivos.sql) | [Leer / Read](https://sqlenvivo.com/detectar-dias-consecutivos-en-sql/) |
+| 2026-04-04 | Rachas en SQL | [SQL](20260404-como-calcular-rachas-en-sql-usando-cte-y-funciones-de-ventana/20260404-como-calcular-rachas-en-sql-usando-cte-y-funciones-de-ventana.sql) | [Leer / Read](https://sqlenvivo.com/rachas-en-sql/) |
+| 2026-04-07 | La primera transacción del día | [SQL](20260407-la-primera-transaccion-del-dia/20260407-la-primera-transaccion-del-dia.sql) | [Leer / Read](https://sqlenvivo.com/primera-transaccion-del-dia/) |
+| 2026-04-14 | Selección de candidatos | [SQL](20260414-seleccion-de-candidatos-usando-sql/20260414-seleccion-de-candidatos-usando-sql.sql) | [Leer / Read](https://sqlenvivo.com/seleccion-de-candidatos-usando-sql/) |
+| 2026-04-16 | Borrar duplicados | [SQL](20260416-borrar-duplicados-en-sql/20260416-borrar-duplicados-en-sql.sql) | [Leer / Read](https://sqlenvivo.com/borrar-duplicados-en-sql/) |
+| 2026-04-22 | Transformar filas en columnas | [SQL](20260422-transformar-filas-en-columnas/20260422-transformar-filas-en-columnas.sql) | [Leer / Read](https://sqlenvivo.com/transformar-filas-en-columnas/) |
+| 2026-05-06 | Días entre la primera y última sesión | [SQL](20260506-calculo-de-dias-entre-la-primera-y-ultima-sesion/20260506-calculo-de-dias-entre-la-primera-y-ultima-sesion.sql) | [Leer / Read](https://sqlenvivo.com/calculo-de-dias-entre-la-primera-y-ultima-sesion/) |
+| 2026-08-04 | Racha de un equipo | [SQL](20260804-racha-de-un-equipo/20260804-racha-de-un-equipo.sql) | [Leer / Read](https://sqlenvivo.com/racha-de-un-equipo/) |
+| 2026-08-15 | Detección de islas numéricas | [SQL](20260815-deteccion-de-islas-numericas/20260815-deteccion-de-islas-numericas.sql) | [Leer / Read](https://sqlenvivo.com/deteccion-de-islas-numericas/) |
+
+---
+
 # ⚠️ **Aviso legal / Legal Notice**
 
 
