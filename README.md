@@ -48,6 +48,7 @@ All content is intended solely for **learning**, **experimentation**, and **tech
 | 2026-05-06 | Días entre la primera y última sesión | [SQL](20260506-calculo-de-dias-entre-la-primera-y-ultima-sesion/20260506-calculo-de-dias-entre-la-primera-y-ultima-sesion.sql) | [Leer / Read](https://sqlenvivo.com/calculo-de-dias-entre-la-primera-y-ultima-sesion/) |
 | 2026-08-04 | Racha de un equipo | [SQL](20260804-racha-de-un-equipo/20260804-racha-de-un-equipo.sql) | [Leer / Read](https://sqlenvivo.com/racha-de-un-equipo/) |
 | 2026-08-15 | Detección de islas numéricas | [SQL](20260815-deteccion-de-islas-numericas/20260815-deteccion-de-islas-numericas.sql) | [Leer / Read](https://sqlenvivo.com/deteccion-de-islas-numericas/) |
+| 2026-12-22 | Productos relacionados: compras en 30 días | [SQL](20261222-productos-relacionados-en-30-dias/20261222-productos-relacionados-en-30-dias.sql) | [Leer / Read](https://sqlenvivo.com/productos-relacionados-en-sql/) |
 
 ---
 
