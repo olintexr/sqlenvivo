@@ -67,9 +67,11 @@ WITH cte_readings AS (
 cte_summary AS (
     -- [ES] Una fila por lector. COUNT(DISTINCT book) cuenta cada título una vez e ignora los NULL.
     -- [EN] One row per reader. COUNT(DISTINCT book) counts each title once and ignores NULLs.
+    -- [ES] Prefiero COUNT(1) a COUNT(*) por velocidad; los gestores actuales hacen esa optimización.
+    -- [EN] I prefer COUNT(1) over COUNT(*) for speed; current engines already make that optimization.
     SELECT
         reader_id,
-        COUNT(*)             AS sessions,
+        COUNT(1)             AS sessions,
         COUNT(DISTINCT book) AS distinct_books,
         SUM(pages)           AS total_pages
     FROM cte_readings
